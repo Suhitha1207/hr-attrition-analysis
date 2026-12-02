@@ -2,6 +2,8 @@
 
 I wanted to practise the kind of question an HR team actually asks: why are people leaving, and where should we act first? I used IBM's HR attrition dataset (1,470 employees) and worked through it in Excel and SQL.
 
+Short case study: [Why do employees leave?](https://suhitha.notion.site/Why-do-employees-leave-An-HR-attrition-case-study-520a4780c7818312852401eb9c5f8711)
+
 ![Dashboard](images/dashboard.png)
 
 ## Data
