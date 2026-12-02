@@ -58,7 +58,7 @@ Two things I noticed while digging:
 - `data/hr_attrition_clean.csv`: cleaned data
 - `images/dashboard.png`: dashboard screenshot
 
-To run the SQL, I loaded the CSV into DB Browser for SQLite as a table called `employees`.
+To run the SQL, I loaded the CSV into DB Browser for SQLite as a table called `employees`. When you import it, make sure number columns like MonthlyIncome and YearsAtCompany are stored as numbers (INTEGER), not text. If they come in as text, the income and tenure bands come out wrong without any error.
 
 ## Next
 
